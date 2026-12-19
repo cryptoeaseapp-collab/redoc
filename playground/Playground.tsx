@@ -17,6 +17,16 @@ type SpecEntry = {
 
 const SPECS: SpecEntry[] = [
   {
+    label: 'Cryptoease',
+    path: '/specs/cryptoease.yaml',
+    type: apiSpecType.OPENAPI,
+  },
+  {
+    label: 'Cryptoease (GraphQL)',
+    path: '/specs/cryptoease.graphql',
+    type: apiSpecType.GRAPHQL,
+  },
+  {
     label: 'Cafe',
     path: '/specs/cafe.yaml',
     type: apiSpecType.OPENAPI,
